@@ -1,0 +1,18 @@
+# Binaries & build artifacts
+bin/
+tmp/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Air live reload logs
+build-errors.log
+
+# Local env overrides
+.env
+.env.production
+.env.*.local

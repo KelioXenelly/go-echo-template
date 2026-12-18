@@ -1,0 +1,15 @@
+# Environment files (production secrets must never be committed)
+.env
+.env.production
+.env.*.local
+
+# Logs
+*.log
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
