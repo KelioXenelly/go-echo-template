@@ -58,6 +58,8 @@ Setelah `APP_ENV` ditentukan, sistem memuat file dengan urutan berikut:
 
 Variabel OS yang sudah ada **tidak ditimpa**, dan jika file `.env.<APP_ENV>` tidak ditemukan (mis. di server production/CI), aplikasi tetap berjalan memakai OS environment variables.
 
+> **Catatan `CORS_ALLOWED_ORIGINS`**: Karena `AllowCredentials: true` aktif di `internal/app/app.go` (untuk mendukung HttpOnly cookie session auth), browser **menolak** nilai wildcard `*`. Gunakan origin eksplisit (mis. `http://localhost:3000,http://localhost:5173`), dan tambahkan port frontend lain lewat `.env.development.local` jika diperlukan.
+
 ## Testing & Quality Check
 
 ```bash
